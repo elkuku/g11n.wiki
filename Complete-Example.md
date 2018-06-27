@@ -133,4 +133,4 @@ if ($dev)
 
 # Debug On
 
-![bildschirmfoto_2018-06-27_12-12-28](https://user-images.githubusercontent.com/33978/41992021-fb4387d2-7a0c-11e8-9eab-3cc0ce007230.png)
+![bildschirmfoto_2018-06-27_13-35-03](https://user-images.githubusercontent.com/33978/41992752-f0fe91ac-7a0e-11e8-9550-10b64568d741.png)
