@@ -5,7 +5,41 @@ Setup your project like so:
 
 # Files
 
+### `de-DE.mytest.po`
+```po
+msgid ""
+msgstr ""
+"Language: de-DE\n"
 
+msgid "Hello test"
+msgstr "Hallo Test"
+
+msgid "Hello %param% test"
+msgstr "Hallo %param% Test"
+
+msgid "There is one monkey in the box."
+msgid_plural "There are %d monkeys in the box."
+msgstr[0] "Es ist ein Affe in der Schachtel."
+msgstr[1] "Es sind %d Affen in der Schachtel."
+```
+### `de-DE.mytest.js.po`
+```po
+msgid ""
+msgstr ""
+"Language: de-DE\n"
+
+msgid "Hello test"
+msgstr "Hallo Test"
+
+msgid "Hello %param% test"
+msgstr "Hallo %param% Test"
+
+msgid "There is one monkey in the box."
+msgid_plural "There are %d monkeys in the box."
+msgstr[0] "Es ist ein Affe in der Schachtel."
+msgstr[1] "Es sind %d Affen in der Schachtel."
+```
+### `/test.php`
 ```php
 <?php
 
