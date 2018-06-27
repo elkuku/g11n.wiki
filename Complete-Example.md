@@ -1,3 +1,11 @@
+# Setup
+Setup your project like so:
+
+![bildschirmfoto_2018-06-27_11-55-01](https://user-images.githubusercontent.com/33978/41992020-fad1e50a-7a0c-11e8-96ca-68e27c90a100.png)
+
+# Files
+
+
 ```php
 <?php
 
@@ -119,3 +127,10 @@ if ($dev)
 }
 
 ```
+# Output
+
+![bildschirmfoto_2018-06-27_13-30-54](https://user-images.githubusercontent.com/33978/41992547-64bb7ebc-7a0e-11e8-8303-c2512df2cb28.png)
+
+# Debug On
+
+![bildschirmfoto_2018-06-27_12-12-28](https://user-images.githubusercontent.com/33978/41992021-fb4387d2-7a0c-11e8-9eab-3cc0ce007230.png)
