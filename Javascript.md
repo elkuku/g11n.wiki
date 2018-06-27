@@ -43,3 +43,22 @@ for (i = 0; i < 4; i++) {
 }
 
 ```
+Suppose you have a german language file like this
+```po
+msgid "Hello test"
+msgstr "Hallo Test"
+
+msgid "There is one monkey in the box."
+msgid_plural "There are %d monkeys in the box."
+msgstr[0] "Es ist ein Affe in der Schachtel."
+msgstr[1] "Es sind %d Affen in der Schachtel."
+```
+Your output would be
+```
+Hallo Test
+
+Es sind 0 Affen in der Schachtel.
+Es ist ein Affe in der Schachtel.
+Es sind 2 Affen in der Schachtel.
+Es sind 3 Affen in der Schachtel.
+```
