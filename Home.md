@@ -7,7 +7,3 @@ The G11n language library brings multilanguage functionality for "small to mid-s
 ## Installation
 
     composer require elkuku/g11n
-
-* [[General Usage|General-usage]]
-* [[Advanced Usage|2.-Advanced-usage]]
-* [[Javascript|Javascript]]
