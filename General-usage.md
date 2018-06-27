@@ -1,5 +1,3 @@
-## Usage example
-
 At a very minimal do the following:
 
 1. Create a composer project
