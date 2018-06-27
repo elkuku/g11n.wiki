@@ -22,3 +22,6 @@ function g11n4t(string $singular, string $plural, int $count, array $parameters 
 ```
 
 [Information on pluralization](https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Plural-forms.html)
+
+[translating plurals](https://www.gnu.org/software/gettext/manual/html_node/Translating-plural-forms.html)
+
