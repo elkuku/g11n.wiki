@@ -32,7 +32,7 @@ In the second line G11n will output the translated strings.
 
 ## Usage
 ```javascript
-g11n3t('Hello test');
+document.write(g11n3t('Hello test'));
 
 for (i = 0; i < 4; i++) {
     document.write(g11n4t(
