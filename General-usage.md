@@ -17,17 +17,27 @@ At a very minimal do the following:
 #!/usr/bin/env php
 <?php
 
-namespace Test;
-
 use ElKuKu\G11n\G11n;
 use ElKuKu\G11n\Support\ExtensionHelper;
 
 include 'vendor/autoload.php';
 
+// Set the language cache directory
 ExtensionHelper::setCacheDir('cache');
+
+// Set the language path(s)
 ExtensionHelper::addDomainPath('someName', 'someDir');
 
+// Set the current language
 G11n::setCurrent('de-DE');
+
+// Do a check here if you are in dev mode
+if (true /* dev mode */)
+{
+    ExtensionHelper::cleanCache();
+}
+
+// Load the language file(s)
 G11n::loadLanguage('someExtension', 'someName');
 
 echo g11n3t('Hello test');
