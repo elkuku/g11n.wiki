@@ -1,5 +1,10 @@
 # Setup
-Setup your project like so:
+Install the libraries
+
+    composer require elkuku/g11n
+    npm install elkuku/g11n-js
+
+Setup your directories like so:
 
 ![bildschirmfoto_2018-06-27_11-55-01](https://user-images.githubusercontent.com/33978/41992020-fad1e50a-7a0c-11e8-96ca-68e27c90a100.png)
 
