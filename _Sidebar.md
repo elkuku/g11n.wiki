@@ -20,5 +20,5 @@
 
 #### Examples
 
-* [[Symfony Bundle Test|Symfony-Bundle-Test]]
 * [[Complete Example|Complete-Example]]
+* [[Symfony Bundle Test|Symfony-Bundle-Test]]
