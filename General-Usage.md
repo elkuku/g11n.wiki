@@ -68,4 +68,4 @@ ExtensionHelper::cleanCache();
 
 To see the changes.
 
-Read about some [[advanced Usage|2.-Advanced-usage]].
+Read about some more [[advanced Usage|Advanced-usage]].
