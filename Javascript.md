@@ -4,22 +4,44 @@ Modern web pages usually are made not only with PHP, so G11n has a subproject at
 
 Just place your javascript language files at the same location as your PHP language files and add a suffix `.js` like `someExtension.js.po` and G11n will process them for Javascript usage.
 
+## Installation
+
+    npm i g11n-js
+
 ## Methods
 Two method are provided:
 
-### g11n3t
 ```javascript
 function g11n3t(original, [parameters])
 ```
 For simple strings
 
-### g11n4t
 ```javascript
 function g11n4t(singular, plural, count, [parameters])
 ```
 For pluralized strings
 
-## Javascript
+## Integration
+Currently we are *working* on two forms of integration:
+
+### 1. Module loaders (recommended?)
+Just `require` the methods you need:
+```javascript
+const g11n3t = require('g11n-js').g11n3t
+const g11n4t = require('g11n-js').g11n4t
+```
+To load the language strings you can include an element in your HTML page
+```html
+<span id="g11n-setup" data-g11n-setup='<?php echo G11n::getJavaScriptJson() ?>'></span>
+```
+This way you can load it from Javascript **after the page has loaded**
+```javascript
+$(function() {
+  g11n.loadJsonData($('#g11n-setup').attr('data-g11n-setup'))
+});
+```
+
+### 2. The "old fashioned" way (to be deprecated?)
 Add this to your HTML code
 ```php
 <script src="g11n-js/dist/g11n-pack.js"></script>
