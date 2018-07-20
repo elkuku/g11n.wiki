@@ -63,7 +63,7 @@ Es sind 2 Affen in der Schachtel.
 Es sind 3 Affen in der Schachtel.
 ```
 
-Note that you can also use [[parameters|2.-Advanced-Usage#parameters]] in Javascript. Just use a hash instead
+Note that you can also use [[parameters|Advanced-Usage#parameters]] in Javascript. Just use a hash instead
 ```javascript
 g11n3t('Hello %param% test', {'%param%': 'ACME'})
 ```
