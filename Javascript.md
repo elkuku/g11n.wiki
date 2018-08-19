@@ -34,8 +34,14 @@ To load the language strings you can include an element in your HTML page
 ```html
 <span id="g11n-setup" data-g11n-setup='<?php echo G11n::getJavaScriptJson() ?>'></span>
 ```
+If you use Twig and have installed the Symfony bundle use
+```twig
+<span id="g11n-setup" data-g11n-setup='{{ getG11nJavascriptJson() }}'></span>
+```
 This way you can load it from Javascript **after the page has loaded**
 ```javascript
+const g11n = require('g11n-js/dist/mloader-g11n')
+
 $(function() {
   g11n.loadJsonData($('#g11n-setup').attr('data-g11n-setup'))
 });
@@ -43,7 +49,7 @@ $(function() {
 
 ### 2. The "old fashioned" way (to be deprecated?)
 Add this to your HTML code
-```php
+```html
 <script src="g11n-js/dist/g11n-pack.js"></script>
 
 <script><?php echo G11n::getJavaScript() ?></script>
